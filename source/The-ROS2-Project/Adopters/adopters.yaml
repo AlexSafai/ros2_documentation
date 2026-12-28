@@ -604,3 +604,14 @@ adopters:
     country:
       - TR
     description: "Saha Robotics develops the Speedy series of autonomous service and delivery robots deployed across 500+ venues. Powered by ROS 2 for autonomous navigation, docking, IoT integration, and remote fleet operations."
+
+  - organization: "Digital Twin Security"
+    organization_url: "https://digitaltwinsecurity.ai"
+    project: "Four Nav2 controllers on the same office errand (study)"
+    project_url: "https://digitaltwinsecurity.ai/research/nav2-controllers-compared/"
+    domain:
+      - Research
+    date_added: "2026-12-27"
+    country:
+      - US
+    description: "Robotics safety testing in simulation. For our study of the four controllers that come with Nav2 (MPPI, DWB, Regulated Pure Pursuit and the Graceful Controller) we ran Nav2 1.3.14 on ROS 2 Jazzy, unchanged, on a simulated TurtleBot 4 in Gazebo through one office errand, with a box, a person, a trolley in a doorway and late laser readings added."
